@@ -417,3 +417,5 @@
 2026-12-01T06:23:33-03:00 dia 51: contenedor 18156479878532364 -> FINISHED
 2026-12-01T06:23:39-03:00 PUBLICADO dia 51 -> media 17965416860997880
 2026-12-01T06:23:40-03:00 Comentario publicado 18184811680435180. Fijado: no soportado por la API oficial (hacerlo a mano si se desea).
+2026-12-01T07:09:22-03:00 Antes de las 19:00: se revisa la ventana anterior (2026-11-30T19:00-03:00).
+2026-12-01T07:09:22-03:00 Ya se publico un Reel en esta ventana (dia 51, 2026-12-01T06:23:39-03:00); no se publica otro.
