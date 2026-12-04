@@ -8,6 +8,11 @@ on:
     - cron: "0 23 * * *"    # 20:00 ART
     - cron: "30 0 * * *"    # 21:30 ART
     - cron: "30 1 * * *"    # 22:30 ART
+    # minutos "raros" (GitHub congestiona :00 y :30): mas chances de que alguna corrida llegue cerca de las 19:00 ART
+    - cron: "47 21 * * *"   # 18:47 ART (espera hasta las 19:00)
+    - cron: "3 22 * * *"    # 19:03 ART
+    - cron: "17 22 * * *"   # 19:17 ART
+    - cron: "41 22 * * *"   # 19:41 ART
   workflow_dispatch:
     inputs:
       dry_run:
