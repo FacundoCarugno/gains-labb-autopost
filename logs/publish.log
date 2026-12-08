@@ -538,3 +538,5 @@
 2026-12-08T03:43:34-03:00 dia 58: contenedor 18157819663532364 -> FINISHED
 2026-12-08T03:43:42-03:00 PUBLICADO dia 58 -> media 17919957222496067
 2026-12-08T03:43:43-03:00 Comentario publicado 18108014282169328. Fijado: no soportado por la API oficial (hacerlo a mano si se desea).
+2026-12-08T04:15:17-03:00 Antes de las 19:00: se revisa la ventana anterior (2026-12-07T19:00-03:00).
+2026-12-08T04:15:17-03:00 Ya se publico un Reel en esta ventana (dia 58, 2026-12-08T03:43:42-03:00); no se publica otro.
