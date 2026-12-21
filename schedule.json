@@ -976,8 +976,14 @@
       "comment_status": "pending",
       "comment_id": null,
       "pin_status": "not_supported_by_api",
-      "attempts": 0,
-      "errors": []
+      "attempts": 1,
+      "errors": [
+        {
+          "at": "2026-12-21T19:24:30-03:00",
+          "where": "publish",
+          "error": "URL publica del video no valida (https://FacundoCarugno.github.io/gains-labb-autopost/videos/dia61_stairs.mp4): no accesible: HTTP Error 404: Not Found"
+        }
+      ]
     },
     {
       "day": 62,
