@@ -1,0 +1,25 @@
+name: Renovar token de Instagram
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 13 * * 1"   # lunes 10:17 ART
+    - cron: "43 15 * * 4"   # jueves, respaldo
+permissions:
+  contents: write
+jobs:
+  renew:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renovar token (no imprime el token)
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          mkdir -p logs
+          set +e
+          python3 autopost/renew_token.py
+          RC=$?
+          git config user.name "gains-labb-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -f logs/token.log; git commit -q -m "log de renovacion de token" && git pull --rebase -q && git push -q
+          exit $RC
