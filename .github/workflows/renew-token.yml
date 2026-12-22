@@ -15,7 +15,9 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_PAT: ${{ secrets.GH_PAT }}
         run: |
+          pip install -q pynacl
           mkdir -p logs
           set +e
           python3 autopost/renew_token.py
