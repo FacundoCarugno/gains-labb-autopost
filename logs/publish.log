@@ -804,3 +804,10 @@
 2026-12-26T03:27:09-03:00 Ya se publico un Reel en esta ventana (dia 65, 2026-12-25T20:48:58-03:00); no se publica otro.
 2026-12-26T04:42:10-03:00 Antes de las 19:00: se revisa la ventana anterior (2026-12-25T19:00-03:00).
 2026-12-26T04:42:10-03:00 Ya se publico un Reel en esta ventana (dia 65, 2026-12-25T20:48:58-03:00); no se publica otro.
+2026-12-26T20:29:03-03:00 Dia 66 (previsto 2026-12-11, ATRASADO) -> inicio
+2026-12-26T20:29:04-03:00 Contenedor creado 18161526037532364
+2026-12-26T20:29:05-03:00 dia 66: contenedor 18161526037532364 -> IN_PROGRESS
+2026-12-26T20:29:35-03:00 dia 66: contenedor 18161526037532364 -> IN_PROGRESS
+2026-12-26T20:30:05-03:00 dia 66: contenedor 18161526037532364 -> FINISHED
+2026-12-26T20:30:13-03:00 PUBLICADO dia 66 -> media 18138237484819059
+2026-12-26T20:30:13-03:00 Comentario publicado 18048733049839124. Fijado: no soportado por la API oficial (hacerlo a mano si se desea).
