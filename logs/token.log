@@ -2,3 +2,4 @@
 2026-12-21T22:09:35-03:00 token renovado (59 dias) y secreto IG_ACCESS_TOKEN actualizado automaticamente
 2026-12-24T17:53:06-03:00 token renovado (60 dias) y secreto IG_ACCESS_TOKEN actualizado automaticamente
 2026-12-28T20:23:50-03:00 token renovado (60 dias) y secreto IG_ACCESS_TOKEN actualizado automaticamente
+2026-12-31T18:33:21-03:00 ERROR renovando token: HTTP 400 en GET refresh_access_token: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","type":"OAuthException","code":190,"error_subcode":0,"fbtrace_id":"Ao8H9Ko9kcqNCvIM80r1l8n"}}
